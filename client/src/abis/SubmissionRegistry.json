@@ -1,4 +1,4 @@
-module.exports = {
+{
   "abi": [
     {
       "inputs": [],
@@ -130,4 +130,4 @@ module.exports = {
       "type": "function"
     }
   ]
-};
+}
